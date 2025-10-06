@@ -1,0 +1,249 @@
+body {
+  background-color: #000;
+  margin: 0;
+  padding: 0;
+  font-family: "Instrument Sans", sans-serif;
+}
+h4{ 
+  color: white;
+}
+
+/* ---------- TITULOS ---------- */
+.titulo {
+  text-align: center;
+  padding: 20px;
+}
+.titulo h1 {
+  font-family: "Bangers", system-ui;
+  font-weight: 100;
+  font-size: 50px;
+  color: rgb(245, 255, 244);
+  text-shadow: 0 0 100px rgba(255, 255, 255, 0.958);
+}
+/* ---------- CONTENEDOR ---------- */
+.contenedor {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* ---------- TARJETAS BASE ---------- */
+.tarjeta {
+  background-color: rgba(0, 0, 0, 0.8);
+  border: 5px solid #d9ff00;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 10px 50px rgb(245, 255, 57);
+  transition: transform 0.3s ease;
+}
+.tarjeta:hover {
+  transform: translateY(-5px);
+}
+
+/* ---------- VARIACIONES ---------- */
+.tarjeta2 {
+  border-color: #0084ff;
+  box-shadow: 0 10px 50px rgb(0, 110, 255);
+}
+.tarjeta3 {
+  border-color: #a305ff;
+  box-shadow: 0 10px 50px rgb(183, 0, 255);
+}
+.tarjeta4 {
+  border-color: #ff00aa;
+  box-shadow: 0 10px 50px rgb(255, 0, 187);
+}
+.tarjeta5 {
+  border-color: #ffa600;
+  box-shadow: 0 10px 50px rgb(255, 158, 2);
+}
+
+.tarjeta6 {
+  border-color: #4dff0c;
+  box-shadow: 0 10px 50px rgb(34, 255, 0);
+}
+.tarjeta7 {
+  border-color: #ff0000;
+  box-shadow: 0 10px 50px rgb(255, 0, 0);
+}
+
+/* ---------- IMAGENES ---------- */
+.tarjeta img {
+  max-width: 80%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.tarjeta2 img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.tarjeta3 img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.tarjeta4 img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+.tarjeta5 img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.tarjeta5 img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+.tarjeta5 img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+.tarjeta6 img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.btn img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+/* ---------- TITULOS DE TARJETAS ---------- */
+.tarjeta h3 {
+  font-family: "Titan One", sans-serif;
+  font-size: 26px;
+  margin-bottom: 10px;
+  color: rgb(234, 255, 0);
+  text-shadow: 0 0 40px rgb(238, 255, 0);
+}
+.tarjeta2 h3 {
+  color: #0084ff;
+  text-shadow: 0 0 40px rgb(0, 132, 255);
+}
+.tarjeta3 h3 {
+  color: #a305ff;
+  text-shadow: 0 0 40px rgb(247, 0, 255);
+}
+.tarjeta4 h3 {
+  color: #ff0080;
+  text-shadow: 0 0 40px rgb(255, 0, 128);
+}
+.tarjeta5 h3 {
+  color: #ff6f00;
+  text-shadow: 0 0 40px rgb(255, 111, 0);
+}
+.tarjeta6 h3 {
+  color: #03ff28;
+  text-shadow: 0 0 40px rgb(0, 255, 60);
+}
+
+.tarjeta7 h3 {
+  color: #ff0000;
+  text-shadow: 0 0 40px rgb(255, 0, 0);
+}
+
+
+
+/* ---------- TEXTO ---------- */
+.tarjeta p {
+  font-size: 18px;
+  text-align: justify;
+  margin-bottom: 15px;
+  color: #d9ff00;
+  text-shadow: 0 0 20px rgb(255, 238, 0);
+}
+.tarjeta2 p {
+  color: #0066ff;
+  text-shadow: 0 0 20px rgb(2, 91, 255);
+}
+.tarjeta3 p {
+  color: #9900ff;
+  text-shadow: 0 0 20px rgb(154, 2, 255);
+}
+
+.tarjeta4 p {
+  color: #ff009d;
+  text-shadow: 0 0 20px rgb(255, 0, 157);
+}
+
+.tarjeta5 p {
+  color: #ff8400;
+  text-shadow: 0 0 20px hsl(25, 100%, 50%);
+}
+.tarjeta6 p {
+  color: #1eff00;
+  text-shadow: 0 0 20px hsl(117, 100%, 50%);
+}
+.tarjeta7 p {
+  color: #ff0000;
+  text-shadow: 0 0 20px hsl(0, 100%, 50%);
+}
+/* ---------- RESPONSIVO ---------- */
+@media (max-width: 768px) {
+  .titulo h1 {
+    font-size: 36px;
+  }
+  .subtitulo {
+    font-size: 22px;
+  }
+  .tarjeta h3 {
+    font-size: 22px;
+  }
+  .tarjeta p {
+    font-size: 16px;
+  }
+}
+@media (max-width: 480px) {
+  .titulo h1 {
+    font-size: 28px;
+  }
+  .subtitulo {
+    font-size: 18px;
+  }
+  .tarjeta {
+    padding: 15px;
+  }
+  .tarjeta h3 {
+    font-size: 20px;
+  }
+  .tarjeta p {
+    font-size: 14px;
+  }
+}
+
+.btn {
+  background-color: #000000;
+  color: #00eeff;
+  padding: 8px 16px;
+  border: 2px solid #00ffea;
+  border-radius: 8px;
+  text-decoration: none;
+   font-family: "Titan One", sans-serif;
+   font-size: 40px;
+   text-align: center;
+}
